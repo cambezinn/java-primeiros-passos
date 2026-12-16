@@ -6,6 +6,7 @@ out/
 *.class
 
 # Configurações pessoais do IntelliJ
+/.idea/
 **/.idea/workspace.xml
 **/.idea/shelf/
 
