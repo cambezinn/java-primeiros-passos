@@ -19,6 +19,7 @@ Nos exercícios propostos, o número no nome da classe é o número do problema 
 
 - [x] `t01_estruturasequencial`: Estrutura sequencial
 - [x] `t02_estruturacondicional`: Estrutura condicional
+- [x] `t03_estruturarepetitiva`: Estrutura repetitiva
 
 ## Como executar
 
