@@ -18,6 +18,7 @@ Nos exercícios propostos, o número no nome da classe é o número do problema 
 ## Tópicos
 
 - [x] `t01_estruturasequencial`: Estrutura sequencial
+- [x] `t02_estruturacondicional`: Estrutura condicional
 
 ## Como executar
 
